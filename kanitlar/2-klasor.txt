@@ -1,0 +1,2 @@
+drwxrwxr-x 2 huseyin kulup 4096 Dec 20 01:43 /srv/kulup
+kulup:x:1003:huseyin
