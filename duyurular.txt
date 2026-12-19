@@ -1,0 +1,4 @@
+23 Aralık: Linux ve Sunucu Yönetimi Eğitimi
+26 Aralık: Yapay Zekâ Atölyesi
+29 Aralık: Web Geliştirme Eğitimi
+30 Aralık: Git ve GitHub Uygulamalı Eğitimi
